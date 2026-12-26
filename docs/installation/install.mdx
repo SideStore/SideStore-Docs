@@ -14,6 +14,9 @@ Before you start, make sure to download all software and complete all setup foun
 :::warning
 Support for issues relating to iloader, can be found at the [idevice Discord server](https://discord.gg/mACqxMxP3X), the SideStore server does not handle issues that occur from iloader.
 :::
+:::note
+If you already have LocalDevVPN or StosVPN, connect to that VPN instead and skip the WireGuard and EMProxy setup steps below.
+:::
 
 ## Installing SideStore
 ### On your computer
@@ -30,12 +33,14 @@ Support for issues relating to iloader, can be found at the [idevice Discord ser
         2. Navigate to 'General', and then 'VPN & Device Management'.
         3. Under the "Developer App" section, select the option named after your Apple Account.
         4. Select "Trust [Apple Account name]", then select "Trust" to confirm.
-        5. Open LocalDevVPN and select 'Connect'.
-        6. Open SideStore.
-        7. Sign in to the Apple Account you used with iloader.
-        8. Navigate to 'My Apps'.
-        9. Tap the '7 DAYS' counter to the right of SideStore to manually refresh it and finish setting up SideStore. (7 represents the number of days until an app's expiry. It will update dynamically to show the number of days left. Tap it to refresh the associated app.)
-        10. If you receive a prompt asking to revoke or create a new signing certificate, tap 'Yes' or 'Refresh Now'.
+        5. Open WireGuard and turn on the SideStore tunnel.
+        6. Open SideStore. If prompted for local network access, allow it.
+        7. In SideStore, navigate to Settings > User Customizations and enable 'EMProxy (WireGuard) Server'.
+        8. Select 'Restart Now' and reopen SideStore.
+        9. Sign in to the Apple Account you used with iloader.
+        10. Navigate to 'My Apps'.
+        11. Tap the '7 DAYS' counter to the right of SideStore to manually refresh it and finish setting up SideStore. (7 represents the number of days until an app's expiry. It will update dynamically to show the number of days left. Tap it to refresh the associated app.)
+        12. If you receive a prompt asking to revoke or create a new signing certificate, tap 'Yes' or 'Refresh Now'.
     </TabItem>
     <TabItem value="16" label="iOS/iPadOS 16.0-17.7.7">
         1. Open the Settings app.
@@ -44,12 +49,14 @@ Support for issues relating to iloader, can be found at the [idevice Discord ser
         4. Select "Trust [Apple Account name]", then select "Trust" to confirm.
         5. Navigate to 'Privacy and Security'.
         6. Scroll to the bottom, and turn on "Developer Mode". Your device will restart.
-        7. Open LocalDevVPN and select 'Connect'.
-        8. Open SideStore.
-        9. Sign in to the Apple Account you used with iloader.
-        10. Navigate to 'My Apps'.
-        11. Tap the '7 DAYS' counter to the right of SideStore to manually refresh it and finish setting up SideStore. (7 represents the number of days until an app's expiry. It will update dynamically to show the number of days left. Tap it to refresh the associated app.)
-        12. If you receive a prompt asking to revoke or create a new signing certificate, tap 'Yes' or 'Refresh Now'.
+        7. Open WireGuard and turn on the SideStore tunnel.
+        8. Open SideStore. If prompted for local network access, allow it.
+        9. In SideStore, navigate to Settings > User Customizations and enable 'EMProxy (WireGuard) Server'.
+        10. Select 'Restart Now' and reopen SideStore.
+        11. Sign in to the Apple Account you used with iloader.
+        12. Navigate to 'My Apps'.
+        13. Tap the '7 DAYS' counter to the right of SideStore to manually refresh it and finish setting up SideStore. (7 represents the number of days until an app's expiry. It will update dynamically to show the number of days left. Tap it to refresh the associated app.)
+        14. If you receive a prompt asking to revoke or create a new signing certificate, tap 'Yes' or 'Refresh Now'.
     </TabItem>
     <TabItem value="18" label="iOS/iPadOS 18.0+" default>
         1. Open the Settings app.
@@ -59,12 +66,14 @@ Support for issues relating to iloader, can be found at the [idevice Discord ser
         5. Enter your passcode to confirm you want to trust the app.
         6. Navigate to 'Privacy and Security'.
         7. Scroll to the bottom, and turn on "Developer Mode". Your device will restart.
-        8. Open LocalDevVPN and select 'Connect'.
-        9. Open SideStore.
-        10. Sign in to the Apple Account you used with iloader.
-        11. Navigate to 'My Apps'.
-        12. Tap the '7 DAYS' counter to the right of SideStore to manually refresh it and finish setting up SideStore. (7 represents the number of days until an app's expiry. It will update dynamically to show the number of days left. Tap it to refresh the associated app.)
-        13. If you receive a prompt asking to revoke or create a new signing certificate, tap 'Yes' or 'Refresh Now'.
+        8. Open WireGuard and turn on the SideStore tunnel.
+        9. Open SideStore. If prompted for local network access, allow it.
+        10. In SideStore, navigate to Settings > User Customizations and enable 'EMProxy (WireGuard) Server'.
+        11. Select 'Restart Now' and reopen SideStore.
+        12. Sign in to the Apple Account you used with iloader.
+        13. Navigate to 'My Apps'.
+        14. Tap the '7 DAYS' counter to the right of SideStore to manually refresh it and finish setting up SideStore. (7 represents the number of days until an app's expiry. It will update dynamically to show the number of days left. Tap it to refresh the associated app.)
+        15. If you receive a prompt asking to revoke or create a new signing certificate, tap 'Yes' or 'Refresh Now'.
     </TabItem>
 </Tabs>
 

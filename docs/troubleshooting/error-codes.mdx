@@ -47,8 +47,8 @@ On LiveContainer+SideStore, this *currently* only works for the **Nightly** rele
 5. Click Manage Pairing File and then Place in All Apps (or place next to SideStore).
 6. Open SideStore when it's done installing.
 7. Refresh SideStore to see if everything is working.
-8. If Step #7 does not work, go to Settings in SideStore, scroll down and click VPN Configuration, and set Device IP to 10.7.0.1 (or if you have modified target LocalDevVPN IPs, whatever you set Device IP to).
-9. If Step #8 does not work, change anisette to Macley.
+8. If Step #7 does not work, go to Settings > Connection Config, set Device IP under User Configuration to 10.7.0.1 (or the corresponding IP in your VPN configuration), and select 'Confirm'.
+9. If Step #8 does not work, change anisette to Jkcoxson.
 10. If Step #9 does not work, reboot your iDevice.
 
 ### (1007) This app is in an invalid format.
@@ -84,7 +84,7 @@ This means SideStore was not able to access the directory where app backups are 
 ### (1403) Unable to connect to SideJITServer.
 `SideStore.OperationError 1403`
 
-Please make sure you are on the same Wi-Fi as your computer running SideJITServer and that your Firewall has been set appropriately. Alternatively, you can use the built in "Enable JIT" option to enable JIT on iOS 17.4-18.6 with LocalDevVPN enabled and Wi-Fi or Airplane Mode.
+Please make sure you are on the same Wi-Fi as your computer running SideJITServer and that your Firewall has been set appropriately. Alternatively, you can use the built in "Enable JIT" option to enable JIT on iOS 17.4-18.6 with WireGuard enabled and Wi-Fi or LocalDevVPN and WiFi or Airplane Mode.
 
 ### (1412) Unable to connect to a V3 anisette server.
 `SideStore.OperationError 1412`
@@ -94,7 +94,7 @@ Your device was unable to receive data from a V3 anisette server. Please try aga
 ### (1414) No Wi-Fi/StosVPN.
 `SideStore.OperationError 1414`
 
-You do not appear to be connected to Wi-Fi and/or LocalDevVPN. SideStore cannot refresh or install applications without Wi-Fi and LocalDevVPN, ensure both are connected. If that doesn't work, [replace your pairing file using iloader](/docs/advanced/pairing-file).
+Make sure your loopback VPN is connected. If you're using WireGuard, ensure Wi-Fi is connected and EMProxy is enabled in SideStore. If that doesn't work, [replace your pairing file using iloader](/docs/advanced/pairing-file).
 
 
 ## Minimuxer Errors
@@ -106,7 +106,7 @@ This means you are attempting to enable JIT on an unsupported iOS version. SideS
 ### (27) AFC was unable to manage files on the device.
 `minimuxer.MinimuxerError 27`
 
-Ensure Wi-Fi and LocalDevVPN are both connected. If the error doesn't resolve, [replace your pairing file with iloader](/docs/advanced/pairing-file).
+Ensure Wi-Fi and your loopback VPN are both connected. If the error doesn't resolve, [replace your pairing file with iloader](/docs/advanced/pairing-file).
 
 If you are on iOS 26.4+, update to SideStore (nightly).
 
