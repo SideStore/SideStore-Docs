@@ -29,11 +29,11 @@ Check our helpful [list of error codes](error-codes)!
 Connection issues with the minimuxer service.
 #### Resolution
 Try refreshing after each step. If they don't work, proceed to the next.
-1. Turn off any DNS-blockers
-2. Ensure WireGuard and Wi-Fi, not cellular, are both connected
-4. Try again (spamming the button sometimes helps)
-5. Restart SideStore
-6. Restart WireGuard Tunnel
+1. Turn off any DNS-blockers.
+2. Ensure your loopback VPN and Wi-Fi are connected
+4. Try refreshing again.
+5. Restart SideStore.
+6. Restart your VPN.
 7. [Replace your pairing file](/docs/advanced/pairing-file) using iloader.
 
 ### SideStore Hangs Partway Through Installation
@@ -100,12 +100,6 @@ Apple changes anisette frequently, which can break SideStore a lot.
 3. Settings -> Anisette Servers -> Enable Auto Rotation: OFF
 4. Settings -> User Customizations -> Anisette Client Config -> Scroll down, click "Remote Server Sync" and then save as overrides
 5. Settings -> User Customizations -> Reset adi.pb (keep headers)
-6. Sign in like normal
-
-#### -29004
-1. Make sure the steps above have been attempted.
-2. Settings -> User Customizations -> Anisette Client Config -> Scroll down, under "Serial Number" save as C02000000000 (C Zero 2 with 9 zeros), then save overrides (not save as overrides)
-4. Settings -> User Customizations -> Reset adi.pb (keep headers)
 6. Sign in like normal
 
 :::note
